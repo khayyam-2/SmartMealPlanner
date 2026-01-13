@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Healthy Meal Plans</string>
+    
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Your Personal Nutrition Assistant</string>
+    
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="predict_meal">Predict Meal Health</string>
+    <string name="history">Prediction History</string>
+    <string name="logout">Logout</string>
+    <string name="enter_meal_details">Enter Meal Details</string>
+    <string name="meal_name">Meal Name</string>
+    
+    <!-- Meal Input Fields -->
+    <string name="num_ingredients">Number of Ingredients</string>
+    <string name="calories">Calories</string>
+    <string name="prep_time">Preparation Time (minutes)</string>
+    <string name="protein">Protein (grams)</string>
+    <string name="fat">Fat (grams)</string>
+    <string name="carbs">Carbohydrates (grams)</string>
+    
+    <!-- Dietary Options -->
+    <string name="vegan">Vegan</string>
+    <string name="vegetarian">Vegetarian</string>
+    <string name="keto">Keto</string>
+    <string name="paleo">Paleo</string>
+    <string name="gluten_free">Gluten Free</string>
+    <string name="mediterranean">Mediterranean</string>
+    
+    <!-- Prediction -->
+    <string name="analyze_meal">Analyze Meal</string>
+    <string name="prediction_result">Prediction Result</string>
+    <string name="healthy_meal">🥗 Healthy Meal!</string>
+    <string name="unhealthy_meal">🍔 Unhealthy Meal</string>
+    <string name="confidence">Confidence</string>
+    <string name="nutritional_info">Nutritional Information</string>
+    <string name="dietary_properties">Dietary Properties</string>
+    <string name="save_to_history">Save to History</string>
+    <string name="analyze_another">Analyze Another Meal</string>
+    
+    <!-- History -->
+    <string name="prediction_history_title">Your Prediction History</string>
+    <string name="no_history">No predictions yet. Start analyzing meals!</string>
+    <string name="delete_all">Delete All</string>
+    <string name="healthy_count">Healthy Meals: %d</string>
+    <string name="unhealthy_count">Unhealthy Meals: %d</string>
+    <string name="total_predictions">Total Predictions: %d</string>
+    
+    <!-- Messages -->
+    <string name="success_login">Login Successful!</string>
+    <string name="success_register">Registration Successful!</string>
+    <string name="error_empty_fields">Please fill all fields</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_login_failed">Invalid credentials</string>
+    <string name="prediction_saved">Prediction saved to history</string>
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+    
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Validation -->
+    <string name="required_field">This field is required</string>
+    <string name="invalid_number">Please enter a valid number</string>
+    
+    <!-- Loading -->
+    <string name="loading">Loading...</string>
+    <string name="analyzing">Analyzing meal...</string>
+    <string name="please_wait">Please wait</string>
+</resources>

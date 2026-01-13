@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Circle Background -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M100,100m-80,0a80,80 0,1,1 160,0a80,80 0,1,1 -160,0" />
+    
+    <!-- Leaf Icon -->
+    <path
+        android:fillColor="@color/healthy_green"
+        android:pathData="M100,50 Q60,50 50,80 Q50,110 100,140 Q150,110 150,80 Q140,50 100,50 Z" />
+    
+    <!-- Vein in Leaf -->
+    <path
+        android:strokeColor="@color/primary_dark_green"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M100,60 L100,120" />
+    
+    <!-- Fork Icon -->
+    <path
+        android:fillColor="@color/accent_orange"
+        android:pathData="M85,100 L85,150 M95,100 L95,150 M80,155 L100,155 M90,105 Q85,110 80,105 M90,105 Q95,110 100,105" />
+</vector>
+
